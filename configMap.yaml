@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: controller-sample
+  namespace: gitops-yogesh
+data:
+  index.html: NCKA hello world !!
